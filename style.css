@@ -1,0 +1,129 @@
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.Övre{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #35424a;
+    border-bottom: #e8491d 3px solid;
+    height: 85px;
+}
+#Rub1{
+    color: #e8491d;
+    padding-left: 200px;
+}
+.Länkar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 200px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+#MidÖvreText{
+    color: white;
+    padding-left: 60px;
+}
+#HEM{
+    color: #e8491d;
+}
+.MidÖvre{
+    background-image: url(./img/showcase.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+}
+#Rub2{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    max-width: 500px;
+}
+#MidÖvreText{
+    max-width: 1000px;
+    padding-right: 60px;
+    text-align: center;
+}
+.Mid{
+    background-color: #35424a;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 85px;
+    padding-left: 320px;
+    padding-right: 320px;
+}
+#RubMid{
+    color: white;
+    font-size: 25px;
+    align-self: center;
+}
+.Sub{
+    display: flex;
+    flex-direction: row;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+#Email{
+    color: black;
+    background-color: white;
+    border: black solid 1px;
+    padding-left: 5px;
+    padding-right: 150px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#Subscr{
+    background-color: #e8491d;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 5px;
+}
+/* SÄTT MARGIN INTE PADDING */
+.Nedre{
+    background-color: rgb(226, 226, 226);
+    height: 550px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+img{
+    height: 200px;
+    width: fit-content;
+}
+h2{
+    font-size: 30px;
+}
+.N1{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-left: 200px;
+    margin-top: 35px;
+}
+.N2{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 35px;
+}
+.N3{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-right: 200px;
+    margin-top: 35px;
+}
+#p1, #p2, #p3{
+    color: black;
+    width: 300px;
+}
